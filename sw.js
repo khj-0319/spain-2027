@@ -1,5 +1,5 @@
 // 오프라인용: 첫 방문 때 사이트 파일을 저장해 두고, 이후에는 저장본을 먼저 보여준 뒤 뒤에서 새 버전을 받아 둡니다.
-const CACHE = 'spain2027-v87';
+const CACHE = 'spain2027-v88';
 const SYNC_API = 'https://spain2027-sync.spain2027trip.workers.dev';
 const FILES = ['./', './index.html', './payload.bin', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
